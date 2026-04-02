@@ -1,0 +1,12 @@
+const str = "1ab5str234"
+//output => 240
+
+function func(str){
+    let sum = 0
+    for(let x of str.split(/[a-z]/)){
+        sum += +x
+    }
+    
+    console.log(sum)
+}
+func(str)
